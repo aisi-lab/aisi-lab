@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="218" viewBox="0 0 1200 340" role="img" aria-label="AISI LAB — Ленар. Инструменты для работы с искусственным интеллектом">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061c16"/><stop offset="1" stop-color="#0c382c"/></linearGradient><radialGradient id="glow"><stop stop-color="#72d0a5" stop-opacity=".17"/><stop offset="1" stop-color="#72d0a5" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<circle cx="1010" cy="100" r="310" fill="url(#glow)"/>
+<g stroke="#6bbb99" stroke-opacity=".10" fill="none"><circle cx="1010" cy="170" r="220"/><circle cx="1010" cy="170" r="160"/><circle cx="1010" cy="170" r="100"/></g>
+<rect x="52" y="46" width="6" height="22" rx="3" fill="#8ce0b7"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="72" y="63" fill="#b4d2c2" font-size="16" letter-spacing="3">ЛЕНАР / ИИ И АВТОМАТИЗАЦИЯ</text>
+<text x="50" y="170" fill="#f1f5ec" font-size="86" font-weight="700" letter-spacing="-3">AISI LAB</text>
+<text x="54" y="221" fill="#c4d8cb" font-size="25">Инструменты для работы с ИИ.</text>
+<text x="54" y="257" fill="#c4d8cb" font-size="25">На своём сервере. Со своими данными.</text>
+<g transform="translate(770 151)"><path d="M0 0H280" stroke="#81bc9d" stroke-width="2"/><g fill="#103c2d" stroke="#8ed8ac" stroke-width="2"><circle r="15"/><circle cx="140" r="23"/><circle cx="280" r="15"/></g><g fill="#b9d1c1" font-size="14" text-anchor="middle"><text y="59">ЗАДАЧА</text><text x="140" y="59">КОМАНДА</text><text x="280" y="59">РЕЗУЛЬТАТ</text></g></g>
+<text x="54" y="309" fill="#7da991" font-size="13" letter-spacing="2">AISI FACTORY · САМОСТОЯТЕЛЬНАЯ УСТАНОВКА</text></g></svg>
